@@ -57,6 +57,7 @@ def main():
         print("Please provide a valid command line argument.")
         print("Check the README for more information regarding the input format.")
 
+
 def print_grid(grid, start, goal):
     print("Generated Grid:")
     for row in grid:
